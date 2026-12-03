@@ -10,18 +10,16 @@
 
 .movies .movie a {
     display: grid;
-    grid-template-columns: minmax(150px, 1fr) 2fr;
-    grid-gap: 20px;
+    grid-template-columns: 150px 1fr;
+    grid-gap: 30px;
+    align-items: start;
     text-decoration: none;
     color: inherit;
 }
 
 .movie img {
-    position: relative;
-    top: -50px;
-    max-width: 150px;
+    margin-top: -50px;
     width: 100%;
-    margin-right: 30px;
     box-shadow: 0 30px 60px -12px rgba(50, 50, 93, 0.25), 0 18px 36px -18px rgba(0, 0, 0, 0.3), 0 -12px 36px -8px rgba(0, 0, 0, 0.025);
 }
 
