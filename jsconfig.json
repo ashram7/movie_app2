@@ -2,7 +2,8 @@
     "compilerOptions": {
         "jsx": "react-jsx",      // JSX를 리액트 방식으로 이해함
         "checkJs": true,         // 자바스크립트(.js, .jsx) 파일도 타입 검사를 함
-        "strict": false          // 초보자에게 너무 엄격한 검사는 끔
+        "strict": false,          // 초보자에게 너무 엄격한 검사는 끔
+        "types": ["vite/client"]
     },
     "include": ["src"]           // src 폴더 안의 파일만 검사함
 }
